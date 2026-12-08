@@ -1,0 +1,35 @@
+.pc {
+  display: grid;
+  grid-template-columns: 170px 1fr;
+  gap: 16px;
+  width: 450px;
+  padding: 16px;
+  border-radius: 18px;
+  background: #16242a;
+  color: #e6eef0;
+  font: 15px system-ui;
+}
+.pc svg {
+  border-radius: 12px;
+  background: #0f181b;
+}
+.pc path {
+  transition: fill 0.5s;
+}
+.opts {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+.opts button {
+  min-width: 32px;
+  height: 32px;
+  border: 2px solid #2c444c;
+  border-radius: 9px;
+  background: #22343a;
+  color: #e6eef0;
+  font: 700 13px system-ui;
+}
+.opts button[aria-pressed='true'] {
+  border-color: #fff;
+}

@@ -1,0 +1,40 @@
+.chat {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.msg {
+  max-width: 78%;
+  margin: 0;
+  padding: 10px 14px;
+  border-radius: 16px;
+  font-size: 15px;
+  animation: pop 0.25s ease-out;
+}
+.msg.me {
+  align-self: flex-end;
+  background: linear-gradient(135deg, #6fc7cf, #3d6bff);
+  color: #0b1214;
+}
+.msg.bot {
+  align-self: flex-start;
+  background: #22343a;
+  color: #e6eef0;
+}
+.dots i {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin: 0 2px;
+  border-radius: 50%;
+  background: #8aa1a7;
+  animation: bounce 1s infinite;
+}
+.dots i:nth-child(2) { animation-delay: 0.15s; }
+.dots i:nth-child(3) { animation-delay: 0.3s; }
+@keyframes pop {
+  from { transform: scale(0.85); opacity: 0; }
+}
+@keyframes bounce {
+  40% { transform: translateY(-5px); }
+}

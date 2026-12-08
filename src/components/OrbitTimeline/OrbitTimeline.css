@@ -1,0 +1,53 @@
+.orb {
+  width: 340px;
+  color: #e6eef0;
+  font: 15px system-ui;
+}
+.orb-sky {
+  position: relative;
+  width: 224px;
+  height: 224px;
+  margin: 28px auto;
+  border: 1px dashed #2f4a52;
+  border-radius: 50%;
+}
+.orb-core {
+  position: absolute;
+  inset: 84px;
+  border-radius: 50%;
+  background: radial-gradient(#6fc7cf, #3d6bff);
+}
+.orb-node {
+  position: absolute;
+  left: calc(50% - 20px);
+  top: calc(50% - 20px);
+  width: 40px;
+  height: 40px;
+  border: 2px solid #3d6bff;
+  border-radius: 50%;
+  background: #0f181b;
+  color: #e6eef0;
+  font: 700 15px system-ui;
+  cursor: pointer;
+  transition: scale 0.2s, background 0.2s;
+}
+.orb-node[aria-pressed='true'] {
+  scale: 1.2;
+  background: #3d6bff;
+}
+.orb-node:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}
+.orb-card {
+  min-height: 92px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: #16242a;
+}
+.orb-card small { color: #6fc7cf; font-weight: 700; }
+.orb-card h3 { margin: 2px 0 4px; font-size: 18px; }
+.orb-card p { margin: 0; color: #b4c6ca; }
+@media (prefers-reduced-motion: reduce) {
+  .orb-node { transition: none; }
+}

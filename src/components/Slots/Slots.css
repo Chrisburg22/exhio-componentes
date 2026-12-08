@@ -1,0 +1,24 @@
+.slots {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+}
+.slots button {
+  padding: 11px 0;
+  border: 1px solid #2c444c;
+  border-radius: 10px;
+  background: #16242a;
+  color: #e6eef0;
+  font: 600 14px system-ui;
+  transition: background 0.2s, transform 0.2s;
+}
+.slots button:disabled {
+  opacity: 0.35;
+  text-decoration: line-through;
+}
+.slots button[aria-pressed='true'] {
+  background: linear-gradient(135deg, #6fc7cf, #3d6bff);
+  border-color: transparent;
+  color: #0b1214;
+  transform: scale(1.06);
+}

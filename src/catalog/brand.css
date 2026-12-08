@@ -1,0 +1,16 @@
+:root {
+  --ink: #231f20;
+  --paper: #f6f5f6;
+  --muted: #9a9396;
+  --line: #322d30;
+  --bg: #0f0d0e;
+  --panel: #161314;
+  --g: linear-gradient(90deg, #eb6c31 0%, #eb6c31 20%, #bc397a 100%);
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: #fff;
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+}

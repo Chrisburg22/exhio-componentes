@@ -1,0 +1,32 @@
+.pw-bars {
+  display: flex;
+  gap: 6px;
+}
+.pw-bars i {
+  flex: 1;
+  height: 8px;
+  border-radius: 4px;
+  background: #22343a;
+  transition: background 0.3s;
+}
+.pw-bars[data-score='1'] i.on { background: #ff7a3d; }
+.pw-bars[data-score='2'] i.on { background: #ffb347; }
+.pw-bars[data-score='3'] i.on { background: #6fc7cf; }
+.pw-bars[data-score='4'] i.on { background: #3d6bff; }
+.pw ul {
+  padding: 0;
+  list-style: none;
+}
+.pw li {
+  color: #7f959b;
+  transition: color 0.3s;
+}
+.pw li::before {
+  content: '○ ';
+}
+.pw li[data-ok='true'] {
+  color: #6fc7cf;
+}
+.pw li[data-ok='true']::before {
+  content: '✓ ';
+}

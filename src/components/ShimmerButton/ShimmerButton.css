@@ -1,0 +1,39 @@
+.shimmer {
+  position: relative;
+  overflow: hidden;
+  padding: 14px 30px;
+  border: 0;
+  border-radius: 999px;
+  color: #0b1214;
+  font: 800 17px system-ui;
+  background: linear-gradient(90deg, #6fc7cf, #3d6bff);
+  cursor: pointer;
+}
+.shimmer::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    110deg,
+    transparent 30%,
+    rgba(255, 255, 255, 0.65) 50%,
+    transparent 70%
+  );
+  transform: translateX(-100%);
+  animation: sweep 2.4s ease-in-out infinite;
+}
+@keyframes sweep {
+  to { transform: translateX(100%); }
+}
+.shimmer:active {
+  transform: scale(0.97);
+}
+.shimmer:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .shimmer::after {
+    animation: none;
+  }
+}

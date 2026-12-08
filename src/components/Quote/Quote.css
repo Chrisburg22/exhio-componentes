@@ -1,0 +1,42 @@
+.qt {
+  width: 400px;
+  padding: 18px;
+  border-radius: 16px;
+  background: #16242a;
+  color: #e6eef0;
+  font: 15px system-ui;
+}
+.qt-row {
+  display: grid;
+  grid-template-columns: 1fr 30px 28px 30px 86px;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 0;
+  border-bottom: 1px solid #22343a;
+}
+.qt-row button {
+  height: 30px;
+  border: 0;
+  border-radius: 8px;
+  background: #22343a;
+  color: #e6eef0;
+  font-size: 17px;
+}
+.qt-row b {
+  text-align: center;
+}
+.qt-row em {
+  text-align: right;
+  font-style: normal;
+  color: #8aa1a7;
+}
+.qt-total {
+  display: flex;
+  justify-content: space-between;
+  margin: 14px 0 0;
+  font-size: 18px;
+}
+.qt-total b {
+  color: #6fc7cf;
+  font-size: 24px;
+}

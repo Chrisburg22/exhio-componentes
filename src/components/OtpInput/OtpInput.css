@@ -1,0 +1,37 @@
+.otp { position: relative; display: flex; gap: 10px; }
+.otp-field {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  width: 100%;
+  cursor: text;
+}
+.otp-box {
+  width: 52px;
+  height: 64px;
+  display: grid;
+  place-items: center;
+  border: 2px solid #2a4048;
+  border-radius: 12px;
+  background: #0f181b;
+  color: #e6eef0;
+  font: 800 28px system-ui;
+  transition: border-color 0.15s;
+}
+.otp-box.on { border-color: #6fc7cf; }
+.otp:focus-within .otp-box.on {
+  box-shadow: 0 0 0 3px #3d6bff66;
+}
+.otp.ok .otp-box {
+  border-color: #5be3a0;
+  color: #5be3a0;
+}
+.otp.error .otp-box { border-color: #ff6b6b; }
+.otp.error { animation: otp-shake 0.4s; }
+@keyframes otp-shake {
+  25% { transform: translateX(-8px); }
+  75% { transform: translateX(8px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .otp.error { animation: none; }
+}

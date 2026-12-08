@@ -1,0 +1,33 @@
+.cmd {
+  width: 400px;
+  min-height: 262px;
+  border-radius: 16px;
+  background: #16242a;
+  border: 1px solid #2c444c;
+  color: #e6eef0;
+  font: 15px system-ui;
+}
+.cmd-input {
+  padding: 15px 16px;
+  border-bottom: 1px solid #22343a;
+}
+.cmd ul {
+  margin: 0;
+  padding: 8px;
+  list-style: none;
+}
+.cmd li {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 12px;
+  border-radius: 9px;
+  color: #b4c6ca;
+}
+.cmd li.on {
+  background: #22343a;
+  color: #fff;
+}
+.cmd kbd {
+  color: #8aa1a7;
+  font: 12px ui-monospace, monospace;
+}

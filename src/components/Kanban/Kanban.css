@@ -1,0 +1,35 @@
+.kb {
+  --w: 140px;
+  position: relative;
+  width: calc(var(--w) * 3 + 24px);
+  height: 232px;
+}
+.kb h4,
+.kb-card {
+  position: absolute;
+  width: var(--w);
+  left: calc(var(--x) * (var(--w) + 12px));
+}
+.kb-card {
+  top: calc(30px + var(--y) * 48px);
+  transition: left 0.45s, top 0.45s;
+}
+.kb h4 {
+  top: 0;
+  margin: 0;
+  font-size: 13px;
+  color: #8aa1a7;
+}
+.kb-card {
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: #16242a;
+  border: 1px solid #22343a;
+  border-left: 4px solid #3d6bff;
+  color: #e6eef0;
+  font-size: 13px;
+  white-space: nowrap;
+}
+.kb-card[data-col='2'] {
+  border-left-color: #6fc7cf;
+}

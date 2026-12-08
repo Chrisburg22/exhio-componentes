@@ -1,0 +1,25 @@
+.app { display: grid; grid-template-columns: 300px 1fr; min-height: 100vh; }
+aside { border-right: 2px solid var(--line); padding: 28px 20px; background: var(--panel); }
+aside h1 { font-size: 22px; margin: 0 0 22px; letter-spacing: -0.03em; }
+aside h1 span { background: var(--g); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+.filtros { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+button { font: inherit; cursor: pointer; color: #d6d0d3; background: transparent; border: 2px solid var(--line); border-radius: 999px; padding: 6px 14px; font-weight: 600; font-size: 13px; }
+button.on { background: var(--g); border-color: transparent; color: #fff; }
+nav { display: flex; flex-direction: column; gap: 8px; }
+nav button { text-align: left; border-radius: 16px; padding: 12px 16px; }
+nav button strong { display: block; font-size: 15px; }
+nav button small { color: var(--muted); font-weight: 500; }
+nav button.on small { color: #ffe3d6; }
+main { padding: 40px 48px; max-width: 980px; }
+.parte { color: #eb6c31; font-weight: 800; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; }
+main h2 { font-size: 44px; letter-spacing: -0.04em; margin: 8px 0; }
+main header p { color: var(--muted); font-size: 18px; margin: 0 0 14px; }
+.techs { display: flex; gap: 8px; }
+.techs span { border: 2px solid var(--line); border-radius: 999px; padding: 4px 14px; font-size: 13px; font-weight: 700; }
+.demo { margin-top: 32px; }
+.stage { background: var(--panel); border: 2px solid var(--line); border-radius: 24px; padding: 56px 40px; }
+.controles { display: flex; gap: 8px; margin-top: 14px; }
+.codigo { margin-top: 32px; background: #1b1819; border: 2px solid var(--line); border-radius: 20px; overflow: hidden; }
+.tabs { display: flex; gap: 8px; padding: 14px; background: #221e20; border-bottom: 2px solid var(--line); }
+.tabs .copiar { margin-left: auto; }
+pre { margin: 0; padding: 24px; overflow: auto; font: 14px/1.6 Menlo, Monaco, monospace; color: #e8e3e5; }
